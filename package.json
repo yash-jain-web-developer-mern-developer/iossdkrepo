@@ -20,7 +20,7 @@
     "pg": "^8.23.1"
   },
   "devDependencies": {
-    "ioredis-mock": "^8.13.1",
+    "ioredis-mock": "^9.0.0",
     "pg-mem": "^3.0.14"
   }
 }
